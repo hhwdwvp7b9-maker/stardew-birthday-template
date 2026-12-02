@@ -5,10 +5,10 @@ const birthdayConfig = {
   venue: '长沙君悦酒店L层自主咖啡厅', venueShort: '长沙君悦酒店',
   navigationUrl: 'https://uri.amap.com/search?keyword=%E7%A4%BA%E4%BE%8B%E5%B8%82%E5%B9%B8%E7%A6%8F%E5%8C%BA%E6%98%9F%E9%9C%B2%E8%B0%B7%E6%B4%BE%E5%AF%B9%E5%B0%8F%E5%B1%8B&src=stardew-birthday&callnative=1',
   schedule: [
-    { label: '抵达鹈鹕镇', time: '待确认', description: '在派对小屋集合，领取今日任务' },
-    { label: '点亮生日蜡烛', time: '待确认', description: '唱生日歌，见证寿星许下新愿望' },
-    { label: '星之果实宴会', time: '待确认', description: '分享蛋糕、游戏和当日限定菜单' },
-    { label: '保存快乐存档', time: '待确认', description: '拍下全员合影，完成特别委托' },
+    { label: '抵达鹈鹕镇', time: '12:08', description: '在派对小屋集合，领取今日任务' },
+    { label: '点亮生日蜡烛', time: '14:00', description: '唱生日歌，见证寿星许下新愿望' },
+    { label: '星之果实宴会', time: '15:00', description: '分享蛋糕、游戏和当日限定菜单' },
+    { label: '保存快乐存档', time: '15:30', description: '拍下全员合影，完成特别委托' },
   ],
 }
 
