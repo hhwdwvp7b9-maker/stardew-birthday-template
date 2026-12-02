@@ -2,7 +2,7 @@ const birthdayConfig = {
   celebrant: '娄别', age: '27',
   birthdayDate: '2026-12-06T12:08:00+08:00', dateDot: '2026 · 12 · 06',
   dateCn: '2026年12月6日 · 星期天', calendarDay: '06', calendarYear: '2026', season: '冬',
-  venue: '长沙君悦酒店L层自主咖啡厅', venueShort: '长沙君悦酒店',
+  venue: '长沙君悦酒店L层自助咖啡厅', venueShort: '长沙君悦酒店',
   navigationUrl: 'https://uri.amap.com/search?keyword=%E7%A4%BA%E4%BE%8B%E5%B8%82%E5%B9%B8%E7%A6%8F%E5%8C%BA%E6%98%9F%E9%9C%B2%E8%B0%B7%E6%B4%BE%E5%AF%B9%E5%B0%8F%E5%B1%8B&src=stardew-birthday&callnative=1',
   schedule: [
     { label: '抵达鹈鹕镇', time: '12:08', description: '在派对小屋集合，领取今日任务' },
@@ -48,9 +48,7 @@ function updateQuest() {
   document.querySelector('#quest-progress').style.width = `${done / birthdayConfig.schedule.length * 100}%`
 }
 
-let gifted = false
 document.querySelectorAll('[data-gift]').forEach((button) => button.addEventListener('click', () => {
-  gifted = true
   document.querySelectorAll('[data-gift]').forEach((item) => item.classList.remove('selected'))
   button.classList.add('selected')
   document.querySelector('#heart-meter').textContent = '♥ ♥ ♥ ♥ ♥'
